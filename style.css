@@ -67,29 +67,24 @@ a:hover {
     margin-right: 6px;
 }
 
-/* 8. АДАПТИВНАЯ ВЁРСТКА (для экранов шириной до 600px) */
 @media (max-width: 600px) {
-    /* Уменьшаем отступы основного блока, чтобы текст занимал больше места на экране */
     .container {
         margin: 10px;
         padding: 20px;
     }
 
-    /* Перестраиваем шапку: фото сверху, текст под ним */
     header {
         flex-direction: column;
         text-align: center;
     }
 
-    /* Настраиваем отступы и размер фото для мобильного экрана */
     header img {
-        margin-right: 0; /* Убираем правый отступ, который был нужен на ПК */
+        margin-right: 0;
         margin-bottom: 15px;
         width: 120px;
         height: 120px;
     }
 
-    /* Делаем так, чтобы каждый контакт начинался с новой строки */
     .contacts a, .contacts span {
         display: block;
         margin-bottom: 5px;
@@ -122,14 +117,11 @@ a:hover {
     background-color: #3b224d;
 }
 
-/* Специальные правила, которые сработают ТОЛЬКО при печати / сохранении в PDF */
 @media print {
-    /* Прячем саму кнопку, чтобы её не было на листе PDF */
     .print-btn {
         display: none;
     }
-
-    /* Убираем серый фон и тени, растягиваем резюме на весь лист А4 */
+    
     body {
         background-color: #ffffff;
     }
